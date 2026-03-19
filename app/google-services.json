@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "37442219567",
+    "project_id": "fir-emailauthapi30-5ee5f",
+    "storage_bucket": "fir-emailauthapi30-5ee5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:37442219567:android:441b95c66edf691d1f20da",
+        "android_client_info": {
+          "package_name": "com.example.firebaseemailauth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAowPahV1PpSh4WXIph1M0L67kyfWSZSq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
